@@ -1,13 +1,6 @@
 # Team Task Manager
-
-Hi there! 👋 Thank you for taking the time to review my technical assessment. 
-
 This repository contains the source code for the **Team Task Manager**, a full-stack web application designed to help teams collaborate, track progress, and manage projects efficiently with role-based access control.
-
 I built this project to demonstrate my ability to design, build, and structure a modern web application from the ground up, paying close attention to clean code, secure authentication, and a responsive user experience.
-
----
-
 ## Approach & Architecture Decisions
 
 When architecting this solution, I wanted to balance modern development practices with simplicity and maintainability:

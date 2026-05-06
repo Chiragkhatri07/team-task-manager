@@ -8,7 +8,7 @@ I built this project to demonstrate my ability to design, build, and structure a
 
 ---
 
-## 🎯 Approach & Architecture Decisions
+## Approach & Architecture Decisions
 
 When architecting this solution, I wanted to balance modern development practices with simplicity and maintainability:
 
@@ -19,7 +19,7 @@ When architecting this solution, I wanted to balance modern development practice
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - **Role-Based Access Control (RBAC)**: Distinct permissions for `Admin` (full control over projects and tasks) and `Member` (limited to viewing and updating their own assigned tasks).
 - **Secure Authentication**: Complete signup and login flows with secure session persistence.
@@ -30,7 +30,7 @@ When architecting this solution, I wanted to balance modern development practice
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Client:** React, Vite, Tailwind CSS, React Router, Axios, Lucide Icons  
 **Server:** Node.js, Express.js  
@@ -38,7 +38,7 @@ When architecting this solution, I wanted to balance modern development practice
 **Auth:** JWT, bcryptjs  
 
 ---
-## 🧪 Recommended Testing Flow
+##  Recommended Testing Flow
 
 To easily test the role-based features, I recommend this quick flow:
 1. Sign up as a new user and select the **Admin** role.
